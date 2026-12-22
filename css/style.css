@@ -4846,3 +4846,8 @@ body {
 .consultas-types > .area-container > h3 { color: #111111; }
 .consultas-types { padding-top: 0; }
 .consultas-types + section { padding-top: 0; }
+
+/* Artigos do blog — texto justificado, com hifenização para reduzir os espaços
+   entre palavras (decisão do cliente, dez. 2026). */
+.blog-article-body p,
+.blog-article-body li { text-align: justify; -webkit-hyphens: auto; hyphens: auto; }
