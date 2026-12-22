@@ -346,7 +346,7 @@ main section:not(:first-of-type):not(.home-areas):not(.consultas-types):not(.are
 }
 
 @media (prefers-reduced-motion: reduce) {
-  main section:not(:first-of-type) {
+  main section:not(:first-of-type):not(.home-areas):not(.consultas-types):not(.area-manifest-inverted):not(.area-symptoms) {
     opacity: 1;
     transform: none;
     transition: none;
