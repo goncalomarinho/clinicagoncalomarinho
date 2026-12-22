@@ -215,7 +215,7 @@
     root.innerHTML = [
       '<section class="team-detail-hero section-spacing">',
       '  <div class="area-container">',
-      '    <a href="equipa.html" class="team-detail-back"><i class="fa-solid fa-arrow-left" aria-hidden="true"></i></a>',
+      '    <a href="equipa.html" class="team-detail-back" aria-label="Voltar à equipa"><i class="fa-solid fa-arrow-left" aria-hidden="true"></i></a>',
       '    <div class="team-detail-grid">',
       '      <div class="team-detail-text">',
       '        <h1>' + member.name + '</h1>',
@@ -238,7 +238,7 @@
       // Duplicate set so the loop point (after translating one full list-width)
       // is visually identical to the start — display:contents keeps these as
       // direct flex children while aria-hiding the repeated content.
-      '          <div aria-hidden="true" style="display:contents">' + others.map(Site.teamCardHTML).join('') + '</div>',
+      '          <div aria-hidden="true" style="display:contents">' + others.map(Site.teamCardHTML).join('').replace(/<a /g, '<a tabindex="-1" ') + '</div>',
       '        </div>',
       '      </div>',
       // Only worth showing nav buttons when the marquee actually loops

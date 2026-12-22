@@ -84,7 +84,7 @@
       '      </ul>',
       '    </nav>',
       '    <div class="header-actions">',
-      '      <a href="marcar-consulta.html" class="cta-button">',
+      '      <a href="marcar-consulta.html" class="cta-button" aria-label="Marcar consulta">',
       '        ' + CALENDAR_ICON,
       '        <span>MARCAR CONSULTA</span>',
       '      </a>',
@@ -124,9 +124,12 @@
 
   Site.mountHeader = function () {
     var host = document.getElementById('site-header');
-    if (host && !host.hasChildNodes()) {
-      host.innerHTML = renderHeader(Site.getCurrentPage());
-    }
+    if (!host) return;
+    // O HTML das páginas já traz uma cópia (para motores de busca e para
+    // aparecer logo). Só é substituída se estiver diferente deste ficheiro.
+    var fresh = document.createElement('div');
+    fresh.innerHTML = renderHeader(Site.getCurrentPage());
+    if (host.innerHTML.trim() !== fresh.innerHTML.trim()) host.innerHTML = fresh.innerHTML;
   };
 
   /* ============================

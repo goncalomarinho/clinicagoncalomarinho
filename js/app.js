@@ -21,7 +21,7 @@
     link.rel = 'stylesheet';
     // Alojado no próprio site (só os conjuntos "solid" e "brands" usados),
     // para não pedir nada a serviços externos — ver a Política de Privacidade.
-    link.href = SITE_ROOT + 'assets/vendor/fontawesome/css/all.min.css';
+    link.href = SITE_ROOT + 'assets/vendor/fontawesome/css/icones.css';
     document.head.appendChild(link);
   }
 

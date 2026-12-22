@@ -30,8 +30,11 @@
 
   Site.mountFooter = function () {
     var host = document.getElementById('site-footer');
-    if (host && !host.hasChildNodes()) {
-      host.innerHTML = renderFooter();
-    }
+    if (!host) return;
+    // O HTML das páginas já traz uma cópia (para motores de busca e para
+    // aparecer logo). Só é substituída se estiver diferente deste ficheiro.
+    var fresh = document.createElement('div');
+    fresh.innerHTML = renderFooter();
+    if (host.innerHTML.trim() !== fresh.innerHTML.trim()) host.innerHTML = fresh.innerHTML;
   };
 })();

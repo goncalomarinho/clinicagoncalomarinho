@@ -21,7 +21,10 @@
   <meta name="twitter:card" content="summary_large_image" />
   <!-- og:end -->
   <script type="application/ld+json">{"@context": "https://schema.org", "@type": "Person", "name": "Ana Monteiro Fernandes", "url": "https://clinicagoncalomarinho.com/equipa-ana-monteiro-fernandes.html", "image": "https://clinicagoncalomarinho.com/assets/team/ana-monteiro-fernandes.webp", "jobTitle": "Médica em formação especializada em Psiquiatria", "worksFor": {"@id": "https://clinicagoncalomarinho.com/#clinica", "@type": "MedicalClinic", "name": "Clínica Gonçalo Marinho"}, "description": "Médica, licenciada e mestre em Medicina pela Faculdade de Medicina da Universidade de Lisboa, atualmente em formação especializada em Psiquiatria de Adultos na Unidade Local de Saúde de Santa Maria.", "identifier": {"@type": "PropertyValue", "propertyID": "Ordem dos Médicos", "value": "73245"}, "knowsAbout": ["Psiquiatria"]}</script>
+  <script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Início", "item": "https://clinicagoncalomarinho.com/"}, {"@type": "ListItem", "position": 2, "name": "Equipa", "item": "https://clinicagoncalomarinho.com/equipa.html"}, {"@type": "ListItem", "position": 3, "name": "Ana Monteiro Fernandes", "item": "https://clinicagoncalomarinho.com/equipa-ana-monteiro-fernandes.html"}]}</script>
   <link rel="icon" type="image/svg+xml" href="assets/brand/logo.svg" />
+  <link rel="preload" href="assets/fonts/montserrat-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin />
+  <link rel="preload" href="assets/fonts/montserrat-latin-700-normal.woff2" as="font" type="font/woff2" crossorigin />
   <link rel="stylesheet" href="assets/fonts/fonts.css" />
   <link rel="stylesheet" href="css/style.css" />
   <script src="js/data/areas-data.js" defer></script>
@@ -40,20 +43,58 @@
   <script src="js/components/home-approach.js" defer></script>
   <script src="js/components/team-grid.js" defer></script>
   <script src="js/components/team-detail.js" defer></script>
-  <script src="js/vendor/libphonenumber-js.min.js" defer></script>
   <script src="js/components/booking-form.js" defer></script>
   <script src="js/components/blog-filter.js" defer></script>
   <script src="js/spa-router.js" defer></script>
   <script src="js/app.js" defer></script>
 </head>
 <body class="page-equipa-membro">
-  <div id="site-header"></div>
+  <div id="site-header"><header class="header">
+  <div class="header-container">
+    <a href="index.html" class="logo" aria-label="Clínica Gonçalo Marinho - Início">
+      <img src="assets/brand/logo.svg" alt="Clínica Gonçalo Marinho">
+    </a>
+    <nav class="primary-nav" aria-label="Navegação principal">
+      <ul class="nav-list">
+<li class="nav-item-wrap"><a href="index.html" class="nav-item">INÍCIO</a></li>
+<li class="nav-item-wrap"><a href="consultas.html" class="nav-item">CONSULTAS</a></li>
+<li class="nav-item-wrap"><a href="equipa.html" class="nav-item active">EQUIPA</a></li>
+<li class="nav-item-wrap"><a href="blog.html" class="nav-item">BLOG</a></li>
+<li class="nav-item-wrap"><a href="contactos.html" class="nav-item">CONTACTOS</a></li>
+      </ul>
+    </nav>
+    <div class="header-actions">
+      <a href="marcar-consulta.html" class="cta-button" aria-label="Marcar consulta">
+        <img src="assets/icons/calendar.png" alt="">
+        <span>MARCAR CONSULTA</span>
+      </a>
+      <button type="button" class="hamburger" aria-label="Abrir menu" aria-expanded="false">
+        <span class="hamburger-icon hamburger-open"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><line x1="3" y1="6" x2="21" y2="6"></line><line x1="3" y1="12" x2="21" y2="12"></line><line x1="3" y1="18" x2="21" y2="18"></line></svg></span>
+        <span class="hamburger-icon hamburger-close"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><line x1="18" y1="6" x2="6" y2="18"></line><line x1="6" y1="6" x2="18" y2="18"></line></svg></span>
+      </button>
+    </div>
+  </div>
+</header></div>
   <!-- Empty on purpose: js/components/team-detail.js reads the ?slug= URL param, looks
        the member up in window.TEAM_MEMBERS (js/data/team-data.js) and renders the
        bio + the "A nossa Equipa" slideshow of everyone else here. -->
   <main id="team-detail" data-member-slug="ana-monteiro-fernandes">
 <section class="team-detail-hero section-spacing">  <div class="area-container">    <a href="equipa.html" class="team-detail-back"><i class="fa-solid fa-arrow-left" aria-hidden="true"></i></a>    <div class="team-detail-grid">      <div class="team-detail-text">        <h1>Ana Monteiro Fernandes</h1>        <p class="team-detail-role">OM 73245</p><p>Médica, licenciada e mestre em Medicina pela Faculdade de Medicina da Universidade de Lisboa, atualmente em formação especializada em Psiquiatria de Adultos na Unidade Local de Saúde de Santa Maria.</p><p>Tem especial interesse nas perturbações do neurodesenvolvimento, nomeadamente na Perturbação de Hiperatividade e Défice de Atenção (PHDA) e na Perturbação do Espetro do Autismo (PEA), bem como nas perturbações do humor e da ansiedade. Dedica igualmente especial atenção à Saúde Mental da Mulher.</p><p>Procura compreender cada paciente na sua individualidade, desenvolvendo estratégias terapêuticas adaptadas às diferentes fases da vida e às necessidades específicas de cada pessoa.</p>      </div>      <div class="team-detail-photo">        <img src="assets/team/ana-detail.webp" alt="Ana Monteiro Fernandes" onerror="this.onerror=null;this.src='assets/icons/user.png';this.classList.add('img-fallback')">      </div>    </div>  </div></section>
   </main>
-  <div id="site-footer"></div>
+  <div id="site-footer"><footer class="footer">
+  <div class="footer-container">
+    <a href="index.html" class="footer-logo">
+      <img src="assets/brand/footer-logo.svg" alt="Clínica Gonçalo Marinho">
+    </a>
+    <ul class="footer-links">
+      <li><a href="politica-privacidade.html" class="footer-link">Política de Privacidade</a></li>
+      <li><a href="termos-condicoes.html" class="footer-link">Termos e Condições</a></li>
+      <li><a href="https://www.livroreclamacoes.pt/Inicio/" class="footer-link" target="_blank" rel="noopener">Livro de Reclamações</a></li>
+    </ul>
+    <div class="social-list">
+      <a href="https://www.instagram.com/goncalomarinhopsiq/" class="social-icon" aria-label="Instagram" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zm0-2.163c-3.259 0-3.667.014-4.947.072-4.358.2-6.78 2.618-6.98 6.98-.059 1.281-.073 1.689-.073 4.948 0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98 1.281.058 1.689.072 4.948.072 3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98-1.281-.059-1.69-.073-4.949-.073zm0 5.838a6.162 6.162 0 1 0 0 12.324 6.162 6.162 0 0 0 0-12.324zm0 10.162a4 4 0 1 1 0-8 4 4 0 0 1 0 8zm6.406-11.845a1.44 1.44 0 1 0 0 2.881 1.44 1.44 0 0 0 0-2.881z"></path></svg></a>
+    </div>
+  </div>
+</footer></div>
 </body>
 </html>

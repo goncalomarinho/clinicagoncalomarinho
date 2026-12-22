@@ -212,9 +212,19 @@
     };
   }
 
+  // A biblioteca de telefones (180 KB) só é pedida quando a página tem o
+  // formulário, em vez de pesar em todas as páginas do site.
+  function loadPhoneLibrary() {
+    if (window.libphonenumber || document.querySelector('script[src*="libphonenumber-js"]')) return;
+    var script = document.createElement('script');
+    script.src = 'js/vendor/libphonenumber-js.min.js';
+    document.head.appendChild(script);
+  }
+
   Site.mountBookingForm = function () {
     var form = document.getElementById('booking-form');
     if (!form) return;
+    loadPhoneLibrary();
 
     form.querySelectorAll('.booking-accordion').forEach(function (accordion) {
       var header = accordion.querySelector('.booking-accordion-header');
