@@ -4846,12 +4846,3 @@ body {
 .consultas-types > .area-container > h3 { color: #111111; }
 .consultas-types { padding-top: 0; }
 .consultas-types + section { padding-top: 0; }
-
-/* Artigos do blog — "Saiba mais": ligações para áreas e artigos relacionados. */
-.blog-related { background: #F7F6F2; border-radius: 16px; padding: var(--space-5); margin: clamp(32px, 4vw, 48px) 0 0; }
-.blog-related h2 { font-size: var(--font-size-base); font-weight: var(--font-weight-bold); margin: 0 0 var(--space-3); }
-.blog-related ul { list-style: none; margin: 0; padding: 0; }
-.blog-related li { font-size: var(--font-size-sm); line-height: 1.5; margin-bottom: var(--space-2); }
-.blog-related li:last-child { margin-bottom: 0; }
-.blog-related a { color: #005BAF; text-decoration: underline; text-underline-offset: 2px; }
-.blog-related a:hover { color: #111111; }
