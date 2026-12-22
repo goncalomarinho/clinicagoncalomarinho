@@ -157,7 +157,10 @@
     var name = form.querySelector('#booking-name').value.trim();
     var phone = form.querySelector('#booking-phone').value.trim();
     var email = form.querySelector('#booking-email').value.trim();
-    var consent = form.querySelector('#booking-consent').checked;
+    // Dez. 2026: a caixa de consentimento deu lugar a uma nota de privacidade
+    // (o tratamento baseia-se no pedido do próprio, não em consentimento).
+    var consentBox = form.querySelector('#booking-consent');
+    var consent = consentBox ? consentBox.checked : true;
 
     var groupsComplete = true;
     form.querySelectorAll('.booking-accordion').forEach(function (acc) {

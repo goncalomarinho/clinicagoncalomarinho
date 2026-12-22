@@ -197,12 +197,20 @@
 
     stopTeamSlideshow();
 
+    // Each member has a page of their own (equipa-<slug>.html) carrying
+    // data-member-slug and its own <title>/description; the old
+    // equipa-membro.html?slug=X address forwards there.
+    var fixedSlug = root.getAttribute('data-member-slug');
     var params = new URLSearchParams(window.location.search);
-    var slug = params.get('slug');
+    var slug = fixedSlug || params.get('slug');
+    if (!fixedSlug && slug && getTeamMember(slug)) {
+      window.location.replace('equipa-' + slug + '.html');
+      return;
+    }
     var member = getTeamMember(slug) || window.TEAM_MEMBERS[0];
     var others = window.TEAM_MEMBERS.filter(function (m) { return m.slug !== member.slug; });
 
-    document.title = member.name + ' | Clínica Gonçalo Marinho';
+    if (!fixedSlug) document.title = member.name + ' | Clínica Gonçalo Marinho';
 
     root.innerHTML = [
       '<section class="team-detail-hero section-spacing">',
@@ -222,7 +230,7 @@
       '</section>',
       '<section class="team-more section-spacing">',
       '  <div class="area-container">',
-      '    <h3>A nossa Equipa</h3>',
+      '    <h3>A nossa equipa</h3>',
       '    <div class="team-slideshow" id="team-slideshow">',
       '      <div class="team-slideshow-viewport">',
       '        <div class="team-slideshow-track">',

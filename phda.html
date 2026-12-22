@@ -4,12 +4,24 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <meta name="theme-color" content="#F7F6F2" />
-  <title>PHDA - Perturbação de Hiperatividade e Défice de Atenção | Clínica Gonçalo Marinho</title>
-  <meta name="description" content="PHDA — Perturbação de Hiperatividade e Défice de Atenção. Sintomas, diagnóstico e acompanhamento em crianças e adultos." />
+  <title>PHDA: avaliação e tratamento — Clínica Gonçalo Marinho</title>
+  <meta name="description" content="Informação sobre desatenção, hiperatividade e impulsividade na PHDA. Conheça a avaliação e o acompanhamento disponíveis na Clínica Gonçalo Marinho." />
+  <link rel="canonical" href="https://clinicagoncalomarinho.com/phda.html" />
+  <!-- og:start -->
+  <meta property="og:type" content="website" />
+  <meta property="og:site_name" content="Clínica Gonçalo Marinho" />
+  <meta property="og:locale" content="pt_PT" />
+  <meta property="og:title" content="PHDA: avaliação e tratamento — Clínica Gonçalo Marinho" />
+  <meta property="og:description" content="Informação sobre desatenção, hiperatividade e impulsividade na PHDA. Conheça a avaliação e o acompanhamento disponíveis na Clínica Gonçalo Marinho." />
+  <meta property="og:url" content="https://clinicagoncalomarinho.com/phda.html" />
+  <meta property="og:image" content="https://clinicagoncalomarinho.com/assets/brand/partilha.jpg" />
+  <meta property="og:image:width" content="1200" />
+  <meta property="og:image:height" content="630" />
+  <meta property="og:image:alt" content="Clínica Gonçalo Marinho — Equipa especializada nas perturbações do Neurodesenvolvimento" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <!-- og:end -->
   <link rel="icon" type="image/svg+xml" href="assets/brand/logo.svg" />
-  <link rel="preconnect" href="https://fonts.googleapis.com" />
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="assets/fonts/fonts.css" />
   <link rel="stylesheet" href="css/style.css" />
   <script src="js/data/areas-data.js" defer></script>
   <script src="js/data/team-data.js" defer></script>
@@ -27,8 +39,9 @@
   <script src="js/components/home-approach.js" defer></script>
   <script src="js/components/team-grid.js" defer></script>
   <script src="js/components/team-detail.js" defer></script>
-  <script src="https://cdn.jsdelivr.net/npm/libphonenumber-js@1/bundle/libphonenumber-js.min.js" defer></script>
+  <script src="js/vendor/libphonenumber-js.min.js" defer></script>
   <script src="js/components/booking-form.js" defer></script>
+  <script src="js/components/blog-filter.js" defer></script>
   <script src="js/spa-router.js" defer></script>
   <script src="js/app.js" defer></script>
 </head>
@@ -38,7 +51,9 @@
     <!-- Empty on purpose: js/components/area-detail.js reads data-area-slug, looks the
          area up in window.AREAS (js/data/areas-data.js) and renders the hero +
          "Quando procurar ajuda" cards here. Edit content in areas-data.js. -->
-    <div id="area-detail" data-area-slug="phda"></div>
+    <div id="area-detail" data-area-slug="phda">
+<section class="area-hero section-spacing">  <div class="area-container">    <div class="area-hero-grid area-hero-grid--full">      <div class="area-hero-text">        <h1>Perturbação de Hiperatividade e Défice de Atenção <span class="hero-title-light">(PHDA)</span></h1><p>É uma perturbação do neurodesenvolvimento que se caracteriza por um padrão persistente de desatenção e/ou hiperatividade-impulsividade.</p><ul class="area-intro-list"><li><strong>Desatenção</strong> — dificuldades em manter a atenção, organizar tarefas, gerir o tempo, seguir instruções e concluir atividades, bem como tendência para esquecimentos e erros por distração.</li><li><strong>Hiperatividade e impulsividade</strong> — atividade motora excessiva, dificuldade em permanecer parado, sensação de inquietação interna, tendência para interromper os outros, responder ou tomar decisões precipitadamente e dificuldade em aguardar a sua vez.</li></ul><p>As manifestações da PHDA têm início na infância e podem persistir na adolescência e na idade adulta. A sua expressão varia de pessoa para pessoa e ao longo da vida, podendo interferir com o funcionamento académico, profissional, familiar e social.</p><p>Em algumas pessoas, a PHDA só é reconhecida e diagnosticada na idade adulta.</p>      </div>    </div>  </div></section><section class="area-symptoms">  <div class="area-container">    <h3>Quando procurar ajuda</h3>    <div class="area-manifest-grid"><div class="area-manifest-card area-manifest-card--dark">  <span class="icon-circle icon-circle--red"><img src="assets/icons/linha/focus.svg" alt="" onerror="this.onerror=null;this.src='assets/icons/user.png';this.classList.add('img-fallback')"></span>  <p>Dificuldade em manter a atenção e facilidade em distrair-se</p>  <span class="underline underline--red"></span></div><div class="area-manifest-card area-manifest-card--dark">  <span class="icon-circle icon-circle--yellow"><img src="assets/icons/linha/list-checks.svg" alt="" onerror="this.onerror=null;this.src='assets/icons/user.png';this.classList.add('img-fallback')"></span>  <p>Dificuldade em organizar e planear tarefas</p>  <span class="underline underline--yellow"></span></div><div class="area-manifest-card area-manifest-card--dark">  <span class="icon-circle icon-circle--blue"><img src="assets/icons/linha/hourglass.svg" alt="" onerror="this.onerror=null;this.src='assets/icons/user.png';this.classList.add('img-fallback')"></span>  <p>Tendência persistente para adiar tarefas</p>  <span class="underline underline--blue"></span></div><div class="area-manifest-card area-manifest-card--dark">  <span class="icon-circle icon-circle--white"><img src="assets/icons/linha/alarm-clock.svg" alt="" onerror="this.onerror=null;this.src='assets/icons/user.png';this.classList.add('img-fallback')"></span>  <p>Dificuldade em gerir o tempo e cumprir prazos</p>  <span class="underline underline--white"></span></div><div class="area-manifest-card area-manifest-card--dark">  <span class="icon-circle icon-circle--yellow"><img src="assets/icons/linha/calendar-x.svg" alt="" onerror="this.onerror=null;this.src='assets/icons/user.png';this.classList.add('img-fallback')"></span>  <p>Esquecimentos frequentes de compromissos e responsabilidades</p>  <span class="underline underline--yellow"></span></div><div class="area-manifest-card area-manifest-card--dark">  <span class="icon-circle icon-circle--red"><img src="assets/icons/linha/flag.svg" alt="" onerror="this.onerror=null;this.src='assets/icons/user.png';this.classList.add('img-fallback')"></span>  <p>Dificuldade em iniciar e concluir tarefas</p>  <span class="underline underline--red"></span></div><div class="area-manifest-card area-manifest-card--dark">  <span class="icon-circle icon-circle--white"><img src="assets/icons/linha/activity.svg" alt="" onerror="this.onerror=null;this.src='assets/icons/user.png';this.classList.add('img-fallback')"></span>  <p>Inquietação interna ou necessidade constante de estar em movimento</p>  <span class="underline underline--white"></span></div><div class="area-manifest-card area-manifest-card--dark">  <span class="icon-circle icon-circle--blue"><img src="assets/icons/linha/zap.svg" alt="" onerror="this.onerror=null;this.src='assets/icons/user.png';this.classList.add('img-fallback')"></span>  <p>Impulsividade nas decisões, nas respostas ou nas interações sociais</p>  <span class="underline underline--blue"></span></div>    </div>  </div></section>
+    </div>
     <!-- Filled in by js/components/area-cta.js with the shared yellow CTA banner. -->
     <div id="area-cta-slot"></div>
   </main>

@@ -4,12 +4,24 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <meta name="theme-color" content="#F7F6F2" />
-  <title>Marcação de Consulta | Clínica Gonçalo Marinho</title>
-  <meta name="description" content="Marque a sua consulta na Clínica Gonçalo Marinho. Preencha o formulário e receba resposta no prazo máximo de 24 horas." />
+  <title>Pedir uma consulta — Clínica Gonçalo Marinho</title>
+  <meta name="description" content="Envie o seu pedido de consulta de Psiquiatria ou Pedopsiquiatria. A equipa administrativa responderá com as disponibilidades e condições de marcação." />
+  <link rel="canonical" href="https://clinicagoncalomarinho.com/marcar-consulta.html" />
+  <!-- og:start -->
+  <meta property="og:type" content="website" />
+  <meta property="og:site_name" content="Clínica Gonçalo Marinho" />
+  <meta property="og:locale" content="pt_PT" />
+  <meta property="og:title" content="Pedir uma consulta — Clínica Gonçalo Marinho" />
+  <meta property="og:description" content="Envie o seu pedido de consulta de Psiquiatria ou Pedopsiquiatria. A equipa administrativa responderá com as disponibilidades e condições de marcação." />
+  <meta property="og:url" content="https://clinicagoncalomarinho.com/marcar-consulta.html" />
+  <meta property="og:image" content="https://clinicagoncalomarinho.com/assets/brand/partilha.jpg" />
+  <meta property="og:image:width" content="1200" />
+  <meta property="og:image:height" content="630" />
+  <meta property="og:image:alt" content="Clínica Gonçalo Marinho — Equipa especializada nas perturbações do Neurodesenvolvimento" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <!-- og:end -->
   <link rel="icon" type="image/svg+xml" href="assets/brand/logo.svg" />
-  <link rel="preconnect" href="https://fonts.googleapis.com" />
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="assets/fonts/fonts.css" />
   <link rel="stylesheet" href="css/style.css" />
   <script src="js/data/areas-data.js" defer></script>
   <script src="js/data/team-data.js" defer></script>
@@ -27,8 +39,9 @@
   <script src="js/components/home-approach.js" defer></script>
   <script src="js/components/team-grid.js" defer></script>
   <script src="js/components/team-detail.js" defer></script>
-  <script src="https://cdn.jsdelivr.net/npm/libphonenumber-js@1/bundle/libphonenumber-js.min.js" defer></script>
+  <script src="js/vendor/libphonenumber-js.min.js" defer></script>
   <script src="js/components/booking-form.js" defer></script>
+  <script src="js/components/blog-filter.js" defer></script>
   <script src="js/spa-router.js" defer></script>
   <script src="js/app.js" defer></script>
 </head>
@@ -48,8 +61,8 @@
 
       <div class="booking-container">
         <div class="booking-head">
-          <h1>Marcação de Consulta</h1>
-          <p>Por favor preencha o formulário e responderemos no prazo máximo de  <strong>24h.</strong></p>
+          <h1>Pedido de marcação de consulta</h1>
+          <p>Por favor preencha o formulário e responderemos no prazo máximo de <strong>24 horas.</strong><br />Se esse prazo coincidir com um fim de semana ou feriado,<br />responderemos no dia útil seguinte.</p>
         </div>
 
         <form class="booking-form" id="booking-form" novalidate>
@@ -131,13 +144,11 @@
           </div>
 
           <div class="booking-field">
-            <textarea id="booking-message" name="message" placeholder="Mensagem (opcional)" rows="1"></textarea>
+            <textarea id="booking-message" name="message" placeholder="Mensagem (opcional)" rows="1" aria-describedby="booking-message-help"></textarea>
+            <p class="booking-help" id="booking-message-help">Utilize este campo para acrescentar informações úteis à marcação. Reserve os detalhes clínicos para a consulta.</p>
           </div>
 
-          <label class="booking-checkbox">
-            <input type="checkbox" id="booking-consent" required />
-            <span>Li e aceito a <a href="politica-privacidade.html">Política de Privacidade</a> e o tratamento dos meus dados pessoais para efeitos de contacto</span>
-          </label>
+          <p class="booking-privacy">A Clínica Gonçalo Marinho utiliza os dados deste formulário para responder ao seu pedido e gerir a marcação da consulta. Para saber como tratamos os seus dados e como exercer os seus direitos, consulte a <a href="politica-privacidade.html">Política de Privacidade</a>.</p>
 
           <button type="submit" class="booking-submit" disabled>
             <span class="booking-submit-label">Enviar pedido de marcação</span>

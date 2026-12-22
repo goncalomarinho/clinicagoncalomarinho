@@ -4,12 +4,24 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <meta name="theme-color" content="#F7F6F2" />
-  <title>Perturbações do Sono | Clínica Gonçalo Marinho</title>
-  <meta name="description" content="Perturbações do sono — insónia, apneia e outras condições que afetam a qualidade do sono. Saiba quando procurar ajuda." />
+  <title>Perturbações do Sono — Clínica Gonçalo Marinho</title>
+  <meta name="description" content="Dificuldade em adormecer, despertares e sono pouco reparador podem afetar o bem-estar. Conheça as perturbações do sono e quando procurar avaliação." />
+  <link rel="canonical" href="https://clinicagoncalomarinho.com/perturbacoes-do-sono.html" />
+  <!-- og:start -->
+  <meta property="og:type" content="website" />
+  <meta property="og:site_name" content="Clínica Gonçalo Marinho" />
+  <meta property="og:locale" content="pt_PT" />
+  <meta property="og:title" content="Perturbações do Sono — Clínica Gonçalo Marinho" />
+  <meta property="og:description" content="Dificuldade em adormecer, despertares e sono pouco reparador podem afetar o bem-estar. Conheça as perturbações do sono e quando procurar avaliação." />
+  <meta property="og:url" content="https://clinicagoncalomarinho.com/perturbacoes-do-sono.html" />
+  <meta property="og:image" content="https://clinicagoncalomarinho.com/assets/brand/partilha.jpg" />
+  <meta property="og:image:width" content="1200" />
+  <meta property="og:image:height" content="630" />
+  <meta property="og:image:alt" content="Clínica Gonçalo Marinho — Equipa especializada nas perturbações do Neurodesenvolvimento" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <!-- og:end -->
   <link rel="icon" type="image/svg+xml" href="assets/brand/logo.svg" />
-  <link rel="preconnect" href="https://fonts.googleapis.com" />
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="assets/fonts/fonts.css" />
   <link rel="stylesheet" href="css/style.css" />
   <script src="js/data/areas-data.js" defer></script>
   <script src="js/data/team-data.js" defer></script>
@@ -27,8 +39,9 @@
   <script src="js/components/home-approach.js" defer></script>
   <script src="js/components/team-grid.js" defer></script>
   <script src="js/components/team-detail.js" defer></script>
-  <script src="https://cdn.jsdelivr.net/npm/libphonenumber-js@1/bundle/libphonenumber-js.min.js" defer></script>
+  <script src="js/vendor/libphonenumber-js.min.js" defer></script>
   <script src="js/components/booking-form.js" defer></script>
+  <script src="js/components/blog-filter.js" defer></script>
   <script src="js/spa-router.js" defer></script>
   <script src="js/app.js" defer></script>
 </head>
@@ -38,7 +51,9 @@
     <!-- Empty on purpose: js/components/area-detail.js reads data-area-slug, looks the
          area up in window.AREAS (js/data/areas-data.js) and renders the hero +
          "Quando procurar ajuda" cards here. Edit content in areas-data.js. -->
-    <div id="area-detail" data-area-slug="perturbacoes-do-sono"></div>
+    <div id="area-detail" data-area-slug="perturbacoes-do-sono">
+<section class="area-hero section-spacing">  <div class="area-container">    <div class="area-hero-grid area-hero-grid--full">      <div class="area-hero-text">        <h1>Perturbações do Sono</h1><p>As perturbações do sono correspondem a um conjunto de condições que afetam a qualidade, a duração ou o ritmo do sono.</p><p>O sono desempenha um papel fundamental na saúde física e mental. Alterações persistentes podem comprometer a atenção, a memória, a regulação emocional, o desempenho académico ou profissional e a qualidade de vida.</p><p>Entre as perturbações do sono incluem-se:</p><ul class="area-intro-list"><li>Insónia</li><li>Apneia Obstrutiva do Sono</li><li>Síndrome das Pernas Inquietas</li><li>Perturbações do Ritmo Circadiano</li><li>Parassonias</li><li>Narcolepsia</li></ul>      </div>    </div>  </div></section><section class="area-symptoms">  <div class="area-container">    <h3>Quando procurar ajuda</h3>    <div class="area-manifest-grid"><div class="area-manifest-card area-manifest-card--dark">  <span class="icon-circle icon-circle--red"><img src="assets/icons/linha/bed.svg" alt="" onerror="this.onerror=null;this.src='assets/icons/user.png';this.classList.add('img-fallback')"></span>  <p>Dificuldade persistente em adormecer</p>  <span class="underline underline--red"></span></div><div class="area-manifest-card area-manifest-card--dark">  <span class="icon-circle icon-circle--yellow"><img src="assets/icons/linha/moon-star.svg" alt="" onerror="this.onerror=null;this.src='assets/icons/user.png';this.classList.add('img-fallback')"></span>  <p>Despertares frequentes durante a noite ou demasiado precoces</p>  <span class="underline underline--yellow"></span></div><div class="area-manifest-card area-manifest-card--dark">  <span class="icon-circle icon-circle--blue"><img src="assets/icons/linha/battery-low.svg" alt="" onerror="this.onerror=null;this.src='assets/icons/user.png';this.classList.add('img-fallback')"></span>  <p>Sensação de sono não reparador</p>  <span class="underline underline--blue"></span></div><div class="area-manifest-card area-manifest-card--dark">  <span class="icon-circle icon-circle--white"><img src="assets/icons/linha/coffee.svg" alt="" onerror="this.onerror=null;this.src='assets/icons/user.png';this.classList.add('img-fallback')"></span>  <p>Sonolência excessiva durante o dia</p>  <span class="underline underline--white"></span></div><div class="area-manifest-card area-manifest-card--dark">  <span class="icon-circle icon-circle--yellow"><img src="assets/icons/linha/frown.svg" alt="" onerror="this.onerror=null;this.src='assets/icons/user.png';this.classList.add('img-fallback')"></span>  <p>Cansaço, irritabilidade ou dificuldade de concentração</p>  <span class="underline underline--yellow"></span></div><div class="area-manifest-card area-manifest-card--dark">  <span class="icon-circle icon-circle--red"><img src="assets/icons/linha/wind.svg" alt="" onerror="this.onerror=null;this.src='assets/icons/user.png';this.classList.add('img-fallback')"></span>  <p>Ressonar intensamente ou apresentar pausas respiratórias durante o sono</p>  <span class="underline underline--red"></span></div><div class="area-manifest-card area-manifest-card--dark">  <span class="icon-circle icon-circle--white"><img src="assets/icons/linha/footprints.svg" alt="" onerror="this.onerror=null;this.src='assets/icons/user.png';this.classList.add('img-fallback')"></span>  <p>Necessidade de movimentar as pernas, sobretudo em repouso e ao anoitecer</p>  <span class="underline underline--white"></span></div><div class="area-manifest-card area-manifest-card--dark">  <span class="icon-circle icon-circle--blue"><img src="assets/icons/linha/clock.svg" alt="" onerror="this.onerror=null;this.src='assets/icons/user.png';this.classList.add('img-fallback')"></span>  <p>Dificuldade em adormecer e acordar nos horários pretendidos</p>  <span class="underline underline--blue"></span></div>    </div>  </div></section>
+    </div>
     <!-- Filled in by js/components/area-cta.js with the shared yellow CTA banner. -->
     <div id="area-cta-slot"></div>
   </main>

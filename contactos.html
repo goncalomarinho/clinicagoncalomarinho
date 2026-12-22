@@ -4,12 +4,24 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <meta name="theme-color" content="#F7F6F2" />
-  <title>Contactos | Clínica Gonçalo Marinho</title>
-  <meta name="description" content="Contactos da Clínica Gonçalo Marinho — morada, telefone, email e formulário de marcação de consulta." />
+  <title>Contactos e localização — Clínica Gonçalo Marinho</title>
+  <meta name="description" content="Contacte a Clínica Gonçalo Marinho para informações e marcações. Consulte a localização das consultas presenciais em Lisboa e as opções de acesso." />
+  <link rel="canonical" href="https://clinicagoncalomarinho.com/contactos.html" />
+  <!-- og:start -->
+  <meta property="og:type" content="website" />
+  <meta property="og:site_name" content="Clínica Gonçalo Marinho" />
+  <meta property="og:locale" content="pt_PT" />
+  <meta property="og:title" content="Contactos e localização — Clínica Gonçalo Marinho" />
+  <meta property="og:description" content="Contacte a Clínica Gonçalo Marinho para informações e marcações. Consulte a localização das consultas presenciais em Lisboa e as opções de acesso." />
+  <meta property="og:url" content="https://clinicagoncalomarinho.com/contactos.html" />
+  <meta property="og:image" content="https://clinicagoncalomarinho.com/assets/brand/partilha.jpg" />
+  <meta property="og:image:width" content="1200" />
+  <meta property="og:image:height" content="630" />
+  <meta property="og:image:alt" content="Clínica Gonçalo Marinho — Equipa especializada nas perturbações do Neurodesenvolvimento" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <!-- og:end -->
   <link rel="icon" type="image/svg+xml" href="assets/brand/logo.svg" />
-  <link rel="preconnect" href="https://fonts.googleapis.com" />
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="assets/fonts/fonts.css" />
   <link rel="stylesheet" href="css/style.css" />
   <script src="js/data/areas-data.js" defer></script>
   <script src="js/data/team-data.js" defer></script>
@@ -27,8 +39,9 @@
   <script src="js/components/home-approach.js" defer></script>
   <script src="js/components/team-grid.js" defer></script>
   <script src="js/components/team-detail.js" defer></script>
-  <script src="https://cdn.jsdelivr.net/npm/libphonenumber-js@1/bundle/libphonenumber-js.min.js" defer></script>
+  <script src="js/vendor/libphonenumber-js.min.js" defer></script>
   <script src="js/components/booking-form.js" defer></script>
+  <script src="js/components/blog-filter.js" defer></script>
   <script src="js/spa-router.js" defer></script>
   <script src="js/app.js" defer></script>
 </head>
@@ -39,28 +52,38 @@
     <!-- HERO -->
     <section class="contact-hero section-spacing">
       <div class="area-container">
-        <div class="contact-hero-grid">
+        <div class="contact-hero-grid contact-hero-grid--full">
           <div class="contact-hero-text">
             <h1>Contactos</h1>
-            <ul class="contact-info-list">
-              <li><img src="assets/contacts/tele.svg" alt="" class="contact-info-icon" /> <a href="tel:+351913310251">+351 913 310 251</a></li>
-              <li><img src="assets/contacts/envelope.svg" alt="" class="contact-info-icon" /> <a href="mailto:geral@clinicagoncalomarinho.com">geral@clinicagoncalomarinho.com</a></li>
+            <ul class="contact-methods">
+              <li><a class="contact-method" href="tel:+351913310251">
+                <span class="contact-method-icon contact-method-icon--wa"><i class="fa-solid fa-phone" aria-hidden="true"></i></span>
+                <span class="contact-method-label">Telefone</span>
+                <span class="contact-method-value">+351 913 310 251</span>
+              </a></li>
+              <li><a class="contact-method" href="mailto:geral@clinicagoncalomarinho.com">
+                <span class="contact-method-icon contact-method-icon--wa"><i class="fa-solid fa-envelope" aria-hidden="true"></i></span>
+                <span class="contact-method-label">Email</span>
+                <span class="contact-method-value">geral@clinicagoncalomarinho.com</span>
+              </a></li>
+              <li><a class="contact-method" href="https://wa.me/351913310251" target="_blank" rel="noopener">
+                <span class="contact-method-icon contact-method-icon--wa"><i class="fa-brands fa-whatsapp" aria-hidden="true"></i></span>
+                <span class="contact-method-label">WhatsApp</span>
+                <span class="contact-method-value">Enviar mensagem</span>
+              </a></li>
             </ul>
-          </div>
-          <div class="contact-hero-image">
-            <img src="assets/illustrations/contacts.svg" alt="Ilustração de uma pessoa ao telefone" />
           </div>
         </div>
       </div>
     </section>
 
     <!-- ONDE ESTAMOS -->
-    <section class="contact-where section-spacing">
+    <section class="contact-where contact-where--white section-spacing">
       <div class="area-container">
         <h3>Onde estamos</h3>
-        <div class="contact-where-grid">
-          <div class="contact-where-left">
-            <div class="contact-card">
+        <div class="contact-where-stack">
+          <div class="contact-where-clinic">
+            <div class="contact-card contact-card--wide">
               <div class="contact-card-head">
                 <span class="contact-card-pin"><img src="assets/contacts/clinica.svg" alt="" /></span>
                 <div>
@@ -70,17 +93,19 @@
               </div>
               <p class="contact-card-text">As consultas presenciais decorrem nas instalações da <strong>Clínica RGF</strong>, onde dispomos de gabinete próprio para o acompanhamento dos nossos pacientes.</p>
             </div>
+          </div>
 
-            <div class="contact-transport-card contact-transport-card--blue">
-              <span class="contact-transport-icon"><img src="assets/contacts/metro.svg" alt="" /></span>
+          <div class="contact-where-transport">
+            <div class="contact-transport-card contact-transport-card--yellow">
+              <span class="contact-transport-icon"><img src="assets/contacts/metro-amarelo.svg" alt="" /></span>
               <div>
                 <div class="contact-transport-title">Metro</div>
                 <p>Estações Lumiar e Quintas das Conchas (Linha Amarela) a 8 min. a pé</p>
               </div>
             </div>
 
-            <div class="contact-transport-card contact-transport-card--yellow">
-              <span class="contact-transport-icon"><img src="assets/contacts/autocarros.svg" alt="" /></span>
+            <div class="contact-transport-card contact-transport-card--blue">
+              <span class="contact-transport-icon"><img src="assets/contacts/autocarros-azul.svg" alt="" /></span>
               <div>
                 <div class="contact-transport-title">Autocarros</div>
                 <p>Linhas 44B, 45B, 207, 717, 736, 747, 2714 com paragens até 4 min. a pé</p>
@@ -96,15 +121,6 @@
             </div>
           </div>
 
-          <div class="contact-map">
-            <iframe
-              src="https://www.google.com/maps?q=Rua+Rainha+Dona+Lu%C3%ADsa+de+Gusm%C3%A3o+14A%2C+1600-687+Lisboa&output=embed"
-              title="Localização da Clínica Gonçalo Marinho no mapa"
-              loading="lazy"
-              referrerpolicy="no-referrer-when-downgrade"
-              allowfullscreen>
-            </iframe>
-          </div>
         </div>
       </div>
     </section>

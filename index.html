@@ -4,12 +4,25 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <meta name="theme-color" content="#F7F6F2" />
-  <title>Clínica Gonçalo Marinho</title>
-  <meta name="description" content="Clínica Gonçalo Marinho — psiquiatria e pedopsiquiatria em Lisboa, com uma abordagem próxima, rigorosa e baseada em evidência científica." />
+  <title>Clínica Gonçalo Marinho — Psiquiatria, PHDA e Autismo em Lisboa</title>
+  <meta name="description" content="Consultas de Psiquiatria e Pedopsiquiatria, online e presenciais em Lisboa. Conheça a equipa e o acompanhamento em saúde mental e neurodesenvolvimento." />
+  <link rel="canonical" href="https://clinicagoncalomarinho.com/" />
+  <!-- og:start -->
+  <meta property="og:type" content="website" />
+  <meta property="og:site_name" content="Clínica Gonçalo Marinho" />
+  <meta property="og:locale" content="pt_PT" />
+  <meta property="og:title" content="Clínica Gonçalo Marinho — Psiquiatria, PHDA e Autismo em Lisboa" />
+  <meta property="og:description" content="Consultas de Psiquiatria e Pedopsiquiatria, online e presenciais em Lisboa. Conheça a equipa e o acompanhamento em saúde mental e neurodesenvolvimento." />
+  <meta property="og:url" content="https://clinicagoncalomarinho.com/" />
+  <meta property="og:image" content="https://clinicagoncalomarinho.com/assets/brand/partilha.jpg" />
+  <meta property="og:image:width" content="1200" />
+  <meta property="og:image:height" content="630" />
+  <meta property="og:image:alt" content="Clínica Gonçalo Marinho — Equipa especializada nas perturbações do Neurodesenvolvimento" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <!-- og:end -->
+  <script type="application/ld+json">{"@context": "https://schema.org", "@type": "MedicalClinic", "@id": "https://clinicagoncalomarinho.com/#clinica", "name": "Clínica Gonçalo Marinho", "url": "https://clinicagoncalomarinho.com/", "logo": "https://clinicagoncalomarinho.com/assets/brand/logo.svg", "telephone": "+351913310251", "email": "geral@clinicagoncalomarinho.com", "address": {"@type": "PostalAddress", "streetAddress": "Rua Rainha Dona Luísa de Gusmão, n.º 14A", "postalCode": "1600-686", "addressLocality": "Lisboa", "addressCountry": "PT"}, "medicalSpecialty": ["Psychiatric", "Pediatric"], "availableService": [{"@type": "MedicalTherapy", "name": "Psiquiatria Geral (adulto)"}, {"@type": "MedicalTherapy", "name": "Neurodesenvolvimento (adulto)"}, {"@type": "MedicalTherapy", "name": "Pedopsiquiatria"}, {"@type": "MedicalTherapy", "name": "Consulta online"}], "sameAs": ["https://www.instagram.com/goncalomarinhopsiq/"]}</script>
   <link rel="icon" type="image/svg+xml" href="assets/brand/logo.svg" />
-  <link rel="preconnect" href="https://fonts.googleapis.com" />
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="assets/fonts/fonts.css" />
   <link rel="stylesheet" href="css/style.css" />
   <script src="js/data/areas-data.js" defer></script>
   <script src="js/data/team-data.js" defer></script>
@@ -27,8 +40,9 @@
   <script src="js/components/home-approach.js" defer></script>
   <script src="js/components/team-grid.js" defer></script>
   <script src="js/components/team-detail.js" defer></script>
-  <script src="https://cdn.jsdelivr.net/npm/libphonenumber-js@1/bundle/libphonenumber-js.min.js" defer></script>
+  <script src="js/vendor/libphonenumber-js.min.js" defer></script>
   <script src="js/components/booking-form.js" defer></script>
+  <script src="js/components/blog-filter.js" defer></script>
   <script src="js/spa-router.js" defer></script>
   <script src="js/app.js" defer></script>
 </head>
@@ -39,11 +53,11 @@
     <section class="home-hero section-spacing">
       <div class="home-hero-grid">
         <div class="home-hero-text">
-          <!-- <p class="home-eyebrow">Consultas de Psiquiatria e Pedopsiquiatria</p> -->
-          <h1>Equipa especializada nas Perturbações do <span class="no-break-word">Neuro&shy;desen&shy;volvi&shy;mento</span></h1>
+                    <h1>Equipa especializada nas perturbações do <span class="no-break-word">Neuro&shy;desen&shy;volvi&shy;mento</span></h1>
+          <p class="home-subtitle">Consultas de Psiquiatria e Pedopsiquiatria,<br />online e presenciais (Lisboa)</p>
           <div class="home-hero-actions">
             <a href="neurodesenvolvimento.html" class="home-hero-btn home-hero-btn--blue">NO ADULTO</a>
-            <a href="neurodesenvolvimento-crianca.html" class="home-hero-btn home-hero-btn--white">NA CRIANÇA</a>
+            <a href="neurodesenvolvimento-crianca.html" class="home-hero-btn home-hero-btn--white">NA CRIANÇA E NO ADOLESCENTE</a>
           </div>
         </div>
         <div class="home-hero-image">
@@ -56,30 +70,19 @@
     <section class="home-areas section-spacing">
       <div class="home-areas-grid">
         <div class="home-areas-title">
-          <h4>Áreas de atuação</h4>
+          <h2>Áreas de atuação</h2>
         </div>
 
         <div id="home-areas-slot"></div>
       </div>
     </section>
 
-    <!-- SOBRE -->
-    <section class="home-intro section-spacing">
-      <img src="assets/decor/hp-yellow.svg" alt="" class="home-intro-decor home-intro-decor--yellow" aria-hidden="true" />
-      <div class="home-intro-container">
-        <div class="home-intro-card">
-          <p>A Clínica Gonçalo Marinho nasceu da vontade de criar um espaço onde cada pessoa se possa sentir escutada, compreendida e acompanhada com proximidade e rigor.</p>
-        </div>
-      </div>
-       <img src="assets/decor/hp-red.svg" alt="" class="home-intro-decor home-intro-decor--red" aria-hidden="true" />
-    </section>
 
     <!-- A NOSSA ABORDAGEM CLÍNICA -->
     <section class="home-approach section-spacing">
       <div class="home-approach-container">
         <div class="home-approach-head">
           <h2>A nossa abordagem clínica</h2>
-          <p>A forma como acompanhamos cada pessoa é tão importante quanto o diagnóstico.</p>
         </div>
 
         <div class="home-approach-list">
@@ -102,7 +105,7 @@
                 "color": "red",
                 "icon": "assets/values/inclusiva.svg",
                 "title": "Inclusiva",
-                "text": "Respeitamos a diversidade e a identidade de cada pessoa, promovendo um ambiente seguro, acolhedor e assertivo, onde todas são tratadas com dignidade e respeito."
+                "text": "Respeitamos a diversidade e a identidade de cada pessoa, promovendo um ambiente seguro, acolhedor e respeitador das diferenças, onde todas são tratadas com dignidade e respeito."
               },
               {
                 "color": "blue",

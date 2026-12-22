@@ -1,0 +1,5 @@
+# Ficheiros locais que não devem ir para o site público
+.claude/
+Claude outputs/
+clinicagoncalomarinho/
+.DS_Store

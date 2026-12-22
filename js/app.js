@@ -10,23 +10,18 @@
   'use strict';
   window.Site = window.Site || {};
 
-  function injectFlaticonUIcons() {
-    if (document.getElementById('fi-cdn')) return;
-    var link = document.createElement('link');
-    link.id = 'fi-cdn';
-    link.rel = 'stylesheet';
-    link.href = 'https://cdn-uicons.flaticon.com/uicons-regular-rounded/css/uicons-regular-rounded.css';
-    document.head.appendChild(link);
-  }
+  // Site root, taken from this script's own address (works from any page,
+  // including 404.html at a missing path).
+  var SITE_ROOT = (document.currentScript && document.currentScript.src || '').replace(/js\/app\.js(\?.*)?$/, '');
 
   function injectFontAwesome() {
     if (document.getElementById('fa-cdn')) return;
     var link = document.createElement('link');
     link.id = 'fa-cdn';
     link.rel = 'stylesheet';
-    link.href = 'https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css';
-    link.crossOrigin = 'anonymous';
-    link.referrerPolicy = 'no-referrer';
+    // Alojado no próprio site (só os conjuntos "solid" e "brands" usados),
+    // para não pedir nada a serviços externos — ver a Política de Privacidade.
+    link.href = SITE_ROOT + 'assets/vendor/fontawesome/css/all.min.css';
     document.head.appendChild(link);
   }
 
@@ -38,7 +33,9 @@
     Site.mountHomeApproach();
     Site.mountTeamGrid();
     Site.mountTeamDetail();
+    if (Site.scheduleTeamBadges) Site.scheduleTeamBadges();
     Site.mountBookingForm();
+    if (Site.mountBlogFilter) Site.mountBlogFilter();
     Site.mountScrollReveal();
     Site.mountDecorReveal();
     Site.mountAlternatingCardReveal('.consultas-modality-card');
@@ -48,7 +45,6 @@
   };
 
   function init() {
-    injectFlaticonUIcons();
     injectFontAwesome();
     Site.mountHeader();
     Site.mountFooter();

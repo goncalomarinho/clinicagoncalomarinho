@@ -4,12 +4,24 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <meta name="theme-color" content="#F7F6F2" />
-  <title>Burnout | Clínica Gonçalo Marinho</title>
-  <meta name="description" content="Burnout: exaustão física e emocional relacionada com stress crónico. Saiba identificar os sinais e quando procurar apoio." />
+  <title>Burnout e Esgotamento Profissional — Clínica Gonçalo Marinho</title>
+  <meta name="description" content="Conheça as manifestações do burnout e o impacto do stresse prolongado no trabalho. Saiba quando pode ser útil procurar avaliação e acompanhamento." />
+  <link rel="canonical" href="https://clinicagoncalomarinho.com/burnout.html" />
+  <!-- og:start -->
+  <meta property="og:type" content="website" />
+  <meta property="og:site_name" content="Clínica Gonçalo Marinho" />
+  <meta property="og:locale" content="pt_PT" />
+  <meta property="og:title" content="Burnout e Esgotamento Profissional — Clínica Gonçalo Marinho" />
+  <meta property="og:description" content="Conheça as manifestações do burnout e o impacto do stresse prolongado no trabalho. Saiba quando pode ser útil procurar avaliação e acompanhamento." />
+  <meta property="og:url" content="https://clinicagoncalomarinho.com/burnout.html" />
+  <meta property="og:image" content="https://clinicagoncalomarinho.com/assets/brand/partilha.jpg" />
+  <meta property="og:image:width" content="1200" />
+  <meta property="og:image:height" content="630" />
+  <meta property="og:image:alt" content="Clínica Gonçalo Marinho — Equipa especializada nas perturbações do Neurodesenvolvimento" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <!-- og:end -->
   <link rel="icon" type="image/svg+xml" href="assets/brand/logo.svg" />
-  <link rel="preconnect" href="https://fonts.googleapis.com" />
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="assets/fonts/fonts.css" />
   <link rel="stylesheet" href="css/style.css" />
   <script src="js/data/areas-data.js" defer></script>
   <script src="js/data/team-data.js" defer></script>
@@ -27,8 +39,9 @@
   <script src="js/components/home-approach.js" defer></script>
   <script src="js/components/team-grid.js" defer></script>
   <script src="js/components/team-detail.js" defer></script>
-  <script src="https://cdn.jsdelivr.net/npm/libphonenumber-js@1/bundle/libphonenumber-js.min.js" defer></script>
+  <script src="js/vendor/libphonenumber-js.min.js" defer></script>
   <script src="js/components/booking-form.js" defer></script>
+  <script src="js/components/blog-filter.js" defer></script>
   <script src="js/spa-router.js" defer></script>
   <script src="js/app.js" defer></script>
 </head>
@@ -38,7 +51,9 @@
     <!-- Empty on purpose: js/components/area-detail.js reads data-area-slug, looks the
          area up in window.AREAS (js/data/areas-data.js) and renders the hero +
          "Quando procurar ajuda" cards here. Edit content in areas-data.js. -->
-    <div id="area-detail" data-area-slug="burnout"></div>
+    <div id="area-detail" data-area-slug="burnout">
+<section class="area-hero section-spacing">  <div class="area-container">    <div class="area-hero-grid area-hero-grid--full">      <div class="area-hero-text">        <h1>Burnout</h1><p>O burnout, também designado por síndrome de esgotamento profissional, resulta da exposição prolongada a situações de stress no contexto laboral.</p><p>Desenvolve-se geralmente de forma gradual, podendo estar associado a um desequilíbrio persistente entre as exigências profissionais e os recursos disponíveis, como o tempo, a autonomia, o apoio e o reconhecimento.</p><p>Caracteriza-se por três dimensões principais:</p><ul class="area-intro-list"><li><strong>Exaustão física e emocional</strong> — sensação persistente de desgaste e falta de energia.</li><li><strong>Distanciamento em relação ao trabalho</strong> — perda de envolvimento, interesse ou identificação com a atividade profissional.</li><li><strong>Diminuição da eficácia profissional</strong> — dificuldades no desempenho das tarefas e sensação de menor capacidade para corresponder às exigências do trabalho.</li></ul>      </div>    </div>  </div></section><section class="area-symptoms">  <div class="area-container">    <h3>Quando procurar ajuda</h3>    <div class="area-manifest-grid"><div class="area-manifest-card area-manifest-card--dark">  <span class="icon-circle icon-circle--red"><img src="assets/icons/linha/battery-low.svg" alt="" onerror="this.onerror=null;this.src='assets/icons/user.png';this.classList.add('img-fallback')"></span>  <p>Cansaço persistente, mesmo após períodos de descanso</p>  <span class="underline underline--red"></span></div><div class="area-manifest-card area-manifest-card--dark">  <span class="icon-circle icon-circle--yellow"><img src="assets/icons/linha/angry.svg" alt="" onerror="this.onerror=null;this.src='assets/icons/user.png';this.classList.add('img-fallback')"></span>  <p>Irritabilidade ou menor tolerância à frustração</p>  <span class="underline underline--yellow"></span></div><div class="area-manifest-card area-manifest-card--dark">  <span class="icon-circle icon-circle--blue"><img src="assets/icons/linha/brain.svg" alt="" onerror="this.onerror=null;this.src='assets/icons/user.png';this.classList.add('img-fallback')"></span>  <p>Dificuldade de concentração, memória e tomada de decisões</p>  <span class="underline underline--blue"></span></div><div class="area-manifest-card area-manifest-card--dark">  <span class="icon-circle icon-circle--white"><img src="assets/icons/linha/moon.svg" alt="" onerror="this.onerror=null;this.src='assets/icons/user.png';this.classList.add('img-fallback')"></span>  <p>Alterações do sono</p>  <span class="underline underline--white"></span></div><div class="area-manifest-card area-manifest-card--dark">  <span class="icon-circle icon-circle--yellow"><img src="assets/icons/linha/trending-down.svg" alt="" onerror="this.onerror=null;this.src='assets/icons/user.png';this.classList.add('img-fallback')"></span>  <p>Perda de motivação e satisfação com o trabalho</p>  <span class="underline underline--yellow"></span></div><div class="area-manifest-card area-manifest-card--dark">  <span class="icon-circle icon-circle--red"><img src="assets/icons/linha/user-x.svg" alt="" onerror="this.onerror=null;this.src='assets/icons/user.png';this.classList.add('img-fallback')"></span>  <p>Distanciamento emocional em relação às tarefas ou aos colegas</p>  <span class="underline underline--red"></span></div><div class="area-manifest-card area-manifest-card--dark">  <span class="icon-circle icon-circle--white"><img src="assets/icons/linha/gauge.svg" alt="" onerror="this.onerror=null;this.src='assets/icons/user.png';this.classList.add('img-fallback')"></span>  <p>Sensação de diminuição do desempenho profissional</p>  <span class="underline underline--white"></span></div><div class="area-manifest-card area-manifest-card--dark">  <span class="icon-circle icon-circle--blue"><img src="assets/icons/linha/laptop.svg" alt="" onerror="this.onerror=null;this.src='assets/icons/user.png';this.classList.add('img-fallback')"></span>  <p>Dificuldade em desligar do trabalho, mesmo fora do horário laboral</p>  <span class="underline underline--blue"></span></div>    </div>  </div></section>
+    </div>
     <!-- Filled in by js/components/area-cta.js with the shared yellow CTA banner. -->
     <div id="area-cta-slot"></div>
   </main>

@@ -16,7 +16,8 @@
   var NAV_ITEMS = [
     { type: 'link', href: 'index.html', label: 'INÍCIO', match: ['index.html'] },
     { type: 'link', href: 'consultas.html', label: 'CONSULTAS', match: ['consultas.html'] },
-    { type: 'link', href: 'equipa.html', label: 'EQUIPA', match: ['equipa.html', 'equipa-membro.html'] },
+    { type: 'link', href: 'equipa.html', label: 'EQUIPA', match: ['equipa.html', 'equipa-membro.html'], prefix: 'equipa-' },
+    { type: 'link', href: 'blog.html', label: 'BLOG', match: ['blog.html'], prefix: 'blog-' },
     { type: 'link', href: 'contactos.html', label: 'CONTACTOS', match: ['contactos.html'] }
   ];
 
@@ -27,6 +28,13 @@
   var CHEVRON_ICON = '<svg class="chevron" viewBox="0 0 12 12" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="3 5 6 8 9 5"></polyline></svg>';
   var HAMBURGER_ICON = '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><line x1="3" y1="6" x2="21" y2="6"></line><line x1="3" y1="12" x2="21" y2="12"></line><line x1="3" y1="18" x2="21" y2="18"></line></svg>';
   var CLOSE_ICON = '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><line x1="18" y1="6" x2="6" y2="18"></line><line x1="6" y1="6" x2="18" y2="18"></line></svg>';
+
+  // A nav link is current when the page is in its `match` list or, for the
+  // blog, when the page name starts with its `prefix` (each article page).
+  function isMatch(item, page) {
+    if (!item.match) return false;
+    return item.match.indexOf(page) !== -1 || !!(item.prefix && page && page.indexOf(item.prefix) === 0);
+  }
 
   // True when the current page is one of this dropdown's own links, so the
   // trigger itself can be marked "active" even though it's not a direct link.
@@ -59,7 +67,7 @@
         ].join('\n');
       }
 
-      var isActiveLink = item.match.indexOf(activePage) !== -1;
+      var isActiveLink = isMatch(item, activePage);
       var cls = 'nav-item' + (isActiveLink ? ' active' : '');
       return '<li class="nav-item-wrap"><a href="' + item.href + '" class="' + cls + '">' + item.label + '</a></li>';
     }).join('\n');
@@ -107,7 +115,7 @@
           var child = header.querySelector('.dropdown-item[href="' + page + '"]');
           if (child) child.classList.add('is-current');
         }
-      } else if (item.match.indexOf(page) !== -1) {
+      } else if (isMatch(item, page)) {
         var node = header.querySelector('.nav-item[href="' + item.href + '"]');
         if (node) node.classList.add('active');
       }

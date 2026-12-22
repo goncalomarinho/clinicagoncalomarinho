@@ -4,12 +4,24 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <meta name="theme-color" content="#F7F6F2" />
-  <title>POC - Perturbação Obsessivo-Compulsiva | Clínica Gonçalo Marinho</title>
-  <meta name="description" content="Perturbação Obsessivo-Compulsiva (POC) — obsessões, compulsões e o seu impacto no dia a dia. Acompanhamento especializado." />
+  <title>POC: avaliação e tratamento — Clínica Gonçalo Marinho</title>
+  <meta name="description" content="Conheça as obsessões e compulsões da Perturbação Obsessivo-Compulsiva e o acompanhamento em saúde mental disponível na Clínica Gonçalo Marinho." />
+  <link rel="canonical" href="https://clinicagoncalomarinho.com/poc.html" />
+  <!-- og:start -->
+  <meta property="og:type" content="website" />
+  <meta property="og:site_name" content="Clínica Gonçalo Marinho" />
+  <meta property="og:locale" content="pt_PT" />
+  <meta property="og:title" content="POC: avaliação e tratamento — Clínica Gonçalo Marinho" />
+  <meta property="og:description" content="Conheça as obsessões e compulsões da Perturbação Obsessivo-Compulsiva e o acompanhamento em saúde mental disponível na Clínica Gonçalo Marinho." />
+  <meta property="og:url" content="https://clinicagoncalomarinho.com/poc.html" />
+  <meta property="og:image" content="https://clinicagoncalomarinho.com/assets/brand/partilha.jpg" />
+  <meta property="og:image:width" content="1200" />
+  <meta property="og:image:height" content="630" />
+  <meta property="og:image:alt" content="Clínica Gonçalo Marinho — Equipa especializada nas perturbações do Neurodesenvolvimento" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <!-- og:end -->
   <link rel="icon" type="image/svg+xml" href="assets/brand/logo.svg" />
-  <link rel="preconnect" href="https://fonts.googleapis.com" />
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="assets/fonts/fonts.css" />
   <link rel="stylesheet" href="css/style.css" />
   <script src="js/data/areas-data.js" defer></script>
   <script src="js/data/team-data.js" defer></script>
@@ -27,8 +39,9 @@
   <script src="js/components/home-approach.js" defer></script>
   <script src="js/components/team-grid.js" defer></script>
   <script src="js/components/team-detail.js" defer></script>
-  <script src="https://cdn.jsdelivr.net/npm/libphonenumber-js@1/bundle/libphonenumber-js.min.js" defer></script>
+  <script src="js/vendor/libphonenumber-js.min.js" defer></script>
   <script src="js/components/booking-form.js" defer></script>
+  <script src="js/components/blog-filter.js" defer></script>
   <script src="js/spa-router.js" defer></script>
   <script src="js/app.js" defer></script>
 </head>
@@ -38,7 +51,9 @@
     <!-- Empty on purpose: js/components/area-detail.js reads data-area-slug, looks the
          area up in window.AREAS (js/data/areas-data.js) and renders the hero +
          "Quando procurar ajuda" cards here. Edit content in areas-data.js. -->
-    <div id="area-detail" data-area-slug="poc"></div>
+    <div id="area-detail" data-area-slug="poc">
+<section class="area-hero section-spacing">  <div class="area-container">    <div class="area-hero-grid area-hero-grid--full">      <div class="area-hero-text">        <h1>Perturbação Obsessivo-Compulsiva <span class="hero-title-light">(POC)</span></h1><p>Caracteriza-se pela presença de obsessões, compulsões ou ambas.</p><ul class="area-intro-list"><li><strong>Obsessões</strong> — pensamentos, imagens ou impulsos intrusivos, repetitivos e indesejados que provocam ansiedade ou desconforto.</li><li><strong>Compulsões</strong> — comportamentos ou atos mentais repetitivos que a pessoa sente necessidade de realizar para reduzir a ansiedade, aliviar o desconforto ou prevenir um acontecimento temido.</li></ul><p>O alívio proporcionado pelas compulsões é frequentemente temporário, contribuindo para a manutenção do ciclo de obsessões e compulsões.</p><p>Estes sintomas podem ocupar uma parte significativa do dia e interferir com a vida pessoal, familiar, académica e profissional.</p>      </div>    </div>  </div></section><section class="area-symptoms">  <div class="area-container">    <h3 class="">Quando procurar ajuda</h3>    <div class="area-manifest-grid"><div class="area-manifest-card area-manifest-card--dark">  <span class="icon-circle icon-circle--red"><img src="assets/icons/linha/brain.svg" alt="" onerror="this.onerror=null;this.src='assets/icons/user.png';this.classList.add('img-fallback')"></span>  <p>Pensamentos intrusivos e indesejados que provocam ansiedade ou desconforto</p>  <span class="underline underline--red"></span></div><div class="area-manifest-card area-manifest-card--dark">  <span class="icon-circle icon-circle--yellow"><img src="assets/icons/linha/lock-keyhole.svg" alt="" onerror="this.onerror=null;this.src='assets/icons/user.png';this.classList.add('img-fallback')"></span>  <p>Necessidade de verificar repetidamente se algo foi feito</p>  <span class="underline underline--yellow"></span></div><div class="area-manifest-card area-manifest-card--dark">  <span class="icon-circle icon-circle--blue"><img src="assets/icons/linha/bug.svg" alt="" onerror="this.onerror=null;this.src='assets/icons/user.png';this.classList.add('img-fallback')"></span>  <p>Medo excessivo de contaminação ou sujidade</p>  <span class="underline underline--blue"></span></div><div class="area-manifest-card area-manifest-card--dark">  <span class="icon-circle icon-circle--white"><img src="assets/icons/linha/droplets.svg" alt="" onerror="this.onerror=null;this.src='assets/icons/user.png';this.classList.add('img-fallback')"></span>  <p>Necessidade de lavar ou limpar repetidamente</p>  <span class="underline underline--white"></span></div><div class="area-manifest-card area-manifest-card--dark">  <span class="icon-circle icon-circle--yellow"><img src="assets/icons/linha/hash.svg" alt="" onerror="this.onerror=null;this.src='assets/icons/user.png';this.classList.add('img-fallback')"></span>  <p>Repetição mental de palavras, números ou frases</p>  <span class="underline underline--yellow"></span></div><div class="area-manifest-card area-manifest-card--dark">  <span class="icon-circle icon-circle--red"><img src="assets/icons/linha/circle-help.svg" alt="" onerror="this.onerror=null;this.src='assets/icons/user.png';this.classList.add('img-fallback')"></span>  <p>Dúvidas persistentes e necessidade de obter confirmação ou certeza</p>  <span class="underline underline--red"></span></div><div class="area-manifest-card area-manifest-card--dark">  <span class="icon-circle icon-circle--white"><img src="assets/icons/linha/door-closed.svg" alt="" onerror="this.onerror=null;this.src='assets/icons/user.png';this.classList.add('img-fallback')"></span>  <p>Evitamento de situações que desencadeiam pensamentos obsessivos</p>  <span class="underline underline--white"></span></div><div class="area-manifest-card area-manifest-card--dark">  <span class="icon-circle icon-circle--blue"><img src="assets/icons/linha/ruler.svg" alt="" onerror="this.onerror=null;this.src='assets/icons/user.png';this.classList.add('img-fallback')"></span>  <p>Necessidade intensa de ordem, simetria ou alinhamento</p>  <span class="underline underline--blue"></span></div>    </div>  </div></section>
+    </div>
     <!-- Filled in by js/components/area-cta.js with the shared yellow CTA banner. -->
     <div id="area-cta-slot"></div>
   </main>

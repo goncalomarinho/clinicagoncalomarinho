@@ -19,7 +19,7 @@
     var area = window.AREAS.find(function (a) { return a.slug === slug; });
     if (!area) return;
 
-    document.title = area.pageTitle || (area.title + ' | Clínica Gonçalo Marinho');
+    // The <title> and description come from each page's own HTML (SEO).
 
     var titleHTML = area.title +
       (area.titleLight ? ' <span class="hero-title-light">(' + area.titleLight + ')</span>' : '');
@@ -27,13 +27,12 @@
     root.innerHTML = [
       '<section class="area-hero section-spacing">',
       '  <div class="area-container">',
-      '    <div class="area-hero-grid">',
+      // Dez. 2026: sem ilustração no topo; o texto ocupa toda a largura.
+      // (A ilustração continua no cartão da homepage — ver home-areas.js.)
+      '    <div class="area-hero-grid area-hero-grid--full">',
       '      <div class="area-hero-text">',
       '        <h1>' + titleHTML + '</h1>',
       area.description.join(''),
-      '      </div>',
-      '      <div class="area-hero-image">',
-      '        <img src="' + area.detailImage + '" alt="Ilustração - ' + area.name.replace(/\n/g, ' ') + '" ' + Site.IMG_FALLBACK_ATTR + ' />',
       '      </div>',
       '    </div>',
       '  </div>',

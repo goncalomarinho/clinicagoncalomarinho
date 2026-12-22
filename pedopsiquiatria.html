@@ -4,12 +4,24 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <meta name="theme-color" content="#F7F6F2" />
-  <title>Pedopsiquiatria | Clínica Gonçalo Marinho</title>
-  <meta name="description" content="Pedopsiquiatria — saúde mental de crianças e adolescentes, com diagnóstico e intervenção precoces." />
+  <title>Pedopsiquiatria em Lisboa e Online — Clínica Gonçalo Marinho</title>
+  <meta name="description" content="Consultas de Pedopsiquiatria para crianças e adolescentes. Avaliação e acompanhamento das dificuldades emocionais, comportamentais e do neurodesenvolvimento." />
+  <link rel="canonical" href="https://clinicagoncalomarinho.com/pedopsiquiatria.html" />
+  <!-- og:start -->
+  <meta property="og:type" content="website" />
+  <meta property="og:site_name" content="Clínica Gonçalo Marinho" />
+  <meta property="og:locale" content="pt_PT" />
+  <meta property="og:title" content="Pedopsiquiatria em Lisboa e Online — Clínica Gonçalo Marinho" />
+  <meta property="og:description" content="Consultas de Pedopsiquiatria para crianças e adolescentes. Avaliação e acompanhamento das dificuldades emocionais, comportamentais e do neurodesenvolvimento." />
+  <meta property="og:url" content="https://clinicagoncalomarinho.com/pedopsiquiatria.html" />
+  <meta property="og:image" content="https://clinicagoncalomarinho.com/assets/brand/partilha.jpg" />
+  <meta property="og:image:width" content="1200" />
+  <meta property="og:image:height" content="630" />
+  <meta property="og:image:alt" content="Clínica Gonçalo Marinho — Equipa especializada nas perturbações do Neurodesenvolvimento" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <!-- og:end -->
   <link rel="icon" type="image/svg+xml" href="assets/brand/logo.svg" />
-  <link rel="preconnect" href="https://fonts.googleapis.com" />
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="assets/fonts/fonts.css" />
   <link rel="stylesheet" href="css/style.css" />
   <script src="js/data/areas-data.js" defer></script>
   <script src="js/data/team-data.js" defer></script>
@@ -27,8 +39,9 @@
   <script src="js/components/home-approach.js" defer></script>
   <script src="js/components/team-grid.js" defer></script>
   <script src="js/components/team-detail.js" defer></script>
-  <script src="https://cdn.jsdelivr.net/npm/libphonenumber-js@1/bundle/libphonenumber-js.min.js" defer></script>
+  <script src="js/vendor/libphonenumber-js.min.js" defer></script>
   <script src="js/components/booking-form.js" defer></script>
+  <script src="js/components/blog-filter.js" defer></script>
   <script src="js/spa-router.js" defer></script>
   <script src="js/app.js" defer></script>
 </head>
@@ -38,7 +51,9 @@
     <!-- Empty on purpose: js/components/area-detail.js reads data-area-slug, looks the
          area up in window.AREAS (js/data/areas-data.js) and renders the hero +
          "Quando procurar ajuda" cards here. Edit content in areas-data.js. -->
-    <div id="area-detail" data-area-slug="pedopsiquiatria"></div>
+    <div id="area-detail" data-area-slug="pedopsiquiatria">
+<section class="area-hero section-spacing">  <div class="area-container">    <div class="area-hero-grid area-hero-grid--full">      <div class="area-hero-text">        <h1>Pedopsiquiatria</h1><p>A Pedopsiquiatria, também designada por Psiquiatria da Infância e da Adolescência, é a especialidade médica dedicada à prevenção, avaliação, diagnóstico e tratamento das perturbações da saúde mental em crianças e adolescentes.</p><p>Entre os motivos mais frequentes de consulta encontram-se as perturbações de ansiedade, do humor e do neurodesenvolvimento, as dificuldades emocionais e comportamentais e os problemas de adaptação a mudanças ou acontecimentos de vida.</p><p>A avaliação tem em conta a fase de desenvolvimento e os contextos familiar, escolar e social da criança ou do adolescente, valorizando o envolvimento da família e, sempre que necessário, a articulação com a escola e outros profissionais de saúde.</p>      </div>    </div>  </div></section><section class="area-symptoms">  <div class="area-container">    <h3 class="">Quando procurar ajuda</h3>    <div class="area-manifest-grid"><div class="area-manifest-card area-manifest-card--dark">  <span class="icon-circle icon-circle--red"><img src="assets/icons/linha/ghost.svg" alt="" onerror="this.onerror=null;this.src='assets/icons/user.png';this.classList.add('img-fallback')"></span>  <p>Ansiedade intensa ou medos excessivos</p>  <span class="underline underline--red"></span></div><div class="area-manifest-card area-manifest-card--dark">  <span class="icon-circle icon-circle--yellow"><img src="assets/icons/linha/graduation-cap.svg" alt="" onerror="this.onerror=null;this.src='assets/icons/user.png';this.classList.add('img-fallback')"></span>  <p>Dificuldades de atenção, aprendizagem ou rendimento escolar</p>  <span class="underline underline--yellow"></span></div><div class="area-manifest-card area-manifest-card--dark">  <span class="icon-circle icon-circle--blue"><img src="assets/icons/linha/users.svg" alt="" onerror="this.onerror=null;this.src='assets/icons/user.png';this.classList.add('img-fallback')"></span>  <p>Dificuldades nas relações familiares ou com os pares</p>  <span class="underline underline--blue"></span></div><div class="area-manifest-card area-manifest-card--dark">  <span class="icon-circle icon-circle--white"><img src="assets/icons/linha/message-circle.svg" alt="" onerror="this.onerror=null;this.src='assets/icons/user.png';this.classList.add('img-fallback')"></span>  <p>Atrasos no desenvolvimento ou dificuldades na comunicação</p>  <span class="underline underline--white"></span></div><div class="area-manifest-card area-manifest-card--dark">  <span class="icon-circle icon-circle--yellow"><img src="assets/icons/linha/zap.svg" alt="" onerror="this.onerror=null;this.src='assets/icons/user.png';this.classList.add('img-fallback')"></span>  <p>Alterações significativas do comportamento</p>  <span class="underline underline--yellow"></span></div><div class="area-manifest-card area-manifest-card--dark">  <span class="icon-circle icon-circle--red"><img src="assets/icons/linha/cloud-rain.svg" alt="" onerror="this.onerror=null;this.src='assets/icons/user.png';this.classList.add('img-fallback')"></span>  <p>Irritabilidade, tristeza ou alterações persistentes do humor</p>  <span class="underline underline--red"></span></div><div class="area-manifest-card area-manifest-card--dark">  <span class="icon-circle icon-circle--white"><img src="assets/icons/linha/moon.svg" alt="" onerror="this.onerror=null;this.src='assets/icons/user.png';this.classList.add('img-fallback')"></span>  <p>Alterações do sono ou da alimentação</p>  <span class="underline underline--white"></span></div><div class="area-manifest-card area-manifest-card--dark">  <span class="icon-circle icon-circle--blue"><img src="assets/icons/linha/shuffle.svg" alt="" onerror="this.onerror=null;this.src='assets/icons/user.png';this.classList.add('img-fallback')"></span>  <p>Dificuldade em lidar com mudanças ou acontecimentos de vida</p>  <span class="underline underline--blue"></span></div>    </div>  </div></section>
+    </div>
     <!-- Filled in by js/components/area-cta.js with the shared yellow CTA banner. -->
     <div id="area-cta-slot"></div>
   </main>

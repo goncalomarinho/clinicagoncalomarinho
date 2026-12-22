@@ -178,6 +178,12 @@
         currentMain.replaceWith(newMain);
       }
       document.title = titleText;
+      // Keep the page's search metadata in step too (description, canonical
+      // address and structured data), not just the <title>.
+      ['meta[name="description"]', 'link[rel="canonical"]', 'script[type="application/ld+json"]'].forEach(function (sel) {
+        Array.prototype.forEach.call(document.head.querySelectorAll(sel), function (el) { el.remove(); });
+        Array.prototype.forEach.call(doc.head.querySelectorAll(sel), function (el) { document.head.appendChild(el.cloneNode(true)); });
+      });
       document.body.className = newBodyClass;
 
       // Update the URL (and window.location) before mounting components —
