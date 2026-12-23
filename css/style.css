@@ -4851,3 +4851,7 @@ body {
    entre palavras (decisão do cliente, dez. 2026). */
 .blog-article-body p,
 .blog-article-body li { text-align: justify; -webkit-hyphens: auto; hyphens: auto; }
+
+/* Confirmação do pedido de consulta — sem ilustração, conteúdo centrado (dez 2026) */
+.page-marcacao-confirmada .booking-hero { min-height: calc(100vh - 224px); display: flex; align-items: center; padding-top: 80px; padding-bottom: 80px; box-sizing: border-box; }
+.page-marcacao-confirmada .booking-hero .booking-container { width: 100%; }
